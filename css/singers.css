@@ -16,7 +16,7 @@ table{
     margin: auto;
 }
 
-td th{
+td, th{
     width: 10%;
     border:solid black 0.5px;
 }
