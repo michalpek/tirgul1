@@ -28,7 +28,7 @@ const bt8=socument.getElemmentById("bt8");
 
 bt1.addeventlistener ("click", ()=> {
     count1 +=1;
-    counttext1.textcontent= 'הצבעות : ${count1}'
+    counttext1.textContent= 'הצבעות : ${count1}';
     }
 )
 
