@@ -18,7 +18,7 @@ table{
 
 td, th{
     width: 10%;
-    border:solid black 0.5px;
+    border:solid black 1px;
 }
 button{
     margin: auto;
