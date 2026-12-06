@@ -6,3 +6,29 @@ let count5=0;
 let count6=0;
 let count7=0;
 let count8=0;
+
+const counttext1 = document.getElemmentById("fs1");
+const counttext2 = document.getElemmentById("fs2");
+const counttext3 = document.getElemmentById("fs3");
+const counttext4 = document.getElemmentById("fs4");
+
+const counttext5 = document.getElemmentById("ms1");
+const counttext6 = document.getElemmentById("ms2");
+const counttext7 = document.getElemmentById("ms3");
+const counttext8 = document.getElemmentById("ms4");
+
+const bt1=socument.getElemmentById("bt1");
+const bt2=socument.getElemmentById("bt2");
+const bt3=socument.getElemmentById("bt3");
+const bt4=socument.getElemmentById("bt4");
+const bt5=socument.getElemmentById("bt5");
+const bt6=socument.getElemmentById("bt6");
+const bt7=socument.getElemmentById("bt7");
+const bt8=socument.getElemmentById("bt8");
+
+bt1.addeventlistener ("click", ()=> {
+    count1 +=1;
+    counttext1.textcontent= 'הצבעות : ${count1}'
+    }
+)
+
