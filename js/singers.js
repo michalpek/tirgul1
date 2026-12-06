@@ -17,14 +17,14 @@ const counttext6 = document.getElementById("ms2");
 const counttext7 = document.getElementById("ms3");
 const counttext8 = document.getElementById("ms4");
 
-const bt1 = document.getElementById("bt1");
-const bt2 = document.getElementById("bt2");
-const bt3 = document.getElementById("bt3");
-const bt4 = document.getElementById("bt4");
-const bt5 = document.getElementById("bt5");
-const bt6 = document.getElementById("bt6");
-const bt7 = document.getElementById("bt7");
-const bt8 = document.getElementById("bt8");
+const bt1 = document.getElementById("btn1");
+const bt2 = document.getElementById("btn2");
+const bt3 = document.getElementById("btn3");
+const bt4 = document.getElementById("btn4");
+const bt5 = document.getElementById("btn5");
+const bt6 = document.getElementById("btn6");
+const bt7 = document.getElementById("btn7");
+const bt8 = document.getElementById("btn8");
 
 bt1.addEventListener("click", () => {
     count1 += 1;
