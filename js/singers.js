@@ -26,9 +26,9 @@ const bt6=socument.getElemmentById("bt6");
 const bt7=socument.getElemmentById("bt7");
 const bt8=socument.getElemmentById("bt8");
 
-bt1.addeventlistener ("click", ()=> {
+bt1.addEventListener ("click", ()=> {
     count1 +=1;
-    counttext1.textContent= 'הצבעות : ${count1}';
+    counttext1.textContent= "הצבעות : ${count1}";
     }
 )
 
