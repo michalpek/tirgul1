@@ -31,4 +31,32 @@ bt1.addEventListener ("click", ()=> {
     counttext1.textContent= "הצבעות : ${count1}";
     }
 )
-
+bt2.addEventListener ("click", ()=> {
+    count1 +=1;
+    counttext2.textContent= "הצבעות : ${count2}";
+    }
+)bt3.addEventListener ("click", ()=> {
+    count1 +=1;
+    counttext3.textContent= "הצבעות : ${count3}";
+    }
+)bt4.addEventListener ("click", ()=> {
+    count1 +=1;
+    counttext4.textContent= "הצבעות : ${count4}";
+    }
+)bt5.addEventListener ("click", ()=> {
+    count1 +=1;
+    counttext5.textContent= "הצבעות : ${count5}";
+    }
+)bt6.addEventListener ("click", ()=> {
+    count1 +=1;
+    counttext6.textContent= "הצבעות : ${count6}";
+    }
+)bt7.addEventListener ("click", ()=> {
+    count1 +=1;
+    counttext7.textContent= "הצבעות : ${count7}";
+    }
+)bt8.addEventListener ("click", ()=> {
+    count1 +=1;
+    counttext8.textContent= "הצבעות : ${count8}";
+    }
+)
